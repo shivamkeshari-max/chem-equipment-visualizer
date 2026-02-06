@@ -1,0 +1,21 @@
+Equipment Name,Type,Flowrate,Pressure,Temperature
+Pump A-101,Centrifugal Pump,250.5,15.2,45.3
+Pump A-102,Gear Pump,180.3,22.1,52.1
+Pump A-103,Centrifugal Pump,320.8,18.5,48.7
+Heat Exchanger HX-201,Shell & Tube,500.2,12.3,65.2
+Heat Exchanger HX-202,Plate Frame,450.1,14.8,72.5
+Reactor R-301,Jacketed Reactor,280.5,25.6,55.8
+Reactor R-302,Jacketed Reactor,320.3,28.2,58.3
+Separator S-401,Cyclone Separator,450.7,8.5,42.1
+Separator S-402,Centrifuge,350.2,10.2,38.5
+Compressor C-501,Rotary Screw,120.8,35.4,62.3
+Compressor C-502,Centrifugal Compressor,200.5,40.1,68.5
+Condenser CND-601,Air Cooled,380.3,9.8,35.2
+Condenser CND-602,Water Cooled,420.5,11.2,32.8
+Distillation Column D-701,Fractionating,600.1,20.5,85.3
+Distillation Column D-702,Fractionating,550.8,22.1,88.7
+Filter F-801,Bag Filter,150.2,5.3,25.4
+Filter F-802,Sand Filter,180.5,6.8,28.1
+Evaporator EV-901,Falling Film,350.6,15.9,78.5
+Evaporator EV-902,Plate Evaporator,300.3,17.2,82.1
+Mixer M-1001,Paddle Mixer,220.8,18.5,48.3
